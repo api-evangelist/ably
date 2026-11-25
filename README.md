@@ -66,7 +66,7 @@
 
 Ably is a realtime messaging platform offering pub/sub, presence, push notifications, chat, LiveSync, and integrations over WebSocket and HTTP. Ably publishes its OpenAPI specifications publicly via the ably/open-specs GitHub repository, with separate specs for the Platform API (REST messaging surface) and the Control API (account, app, and key management).
 
-**Areas:** Real-Time · WebSocket · Pub/Sub · Messaging · Streaming · Push Notifications · Chat · LiveSync
+**Areas:** Real-Time · WebSocket · Pub/Sub · Messaging · Streaming · Push Notifications · Chat · Live Sync
 
 ## Ably on APIs.io
 
@@ -196,11 +196,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Ably Trust Center](https://apis.io/security/ably/ably-trust-center/)
 - [Ably Vulnerability Disclosure](https://apis.io/security/ably/ably-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Ably Plans Pricing](https://apis.io/plans/ably/ably-plans-pricing/)
+- [Ably Price Estimates](https://apis.io/plans/ably/ably-price-estimates/)
 
 #### Rate limits (1)
 
@@ -226,18 +227,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.8** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 57.8 |
+| Contract quality | 58.8 |
 | Contract governance | 13.6 |
-| Operational transparency | 39.5 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 26.3 |
+| Access clarity | 46.8 |
 
-**Agent readiness 26.8** — agent-aware
+**Agent readiness 26.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -262,6 +263,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
