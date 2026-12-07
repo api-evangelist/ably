@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ably is a realtime messaging platform offering pub/sub, presence, push notifications, chat, LiveSync, and integrations over WebSocket and HTTP. Ably publishes its OpenAPI specifications publicly via the ably/open-specs GitHub repository, with separate specs for the Platform API (REST messaging surface) and the Control API (account, app, and key management).
+Ably is a realtime messaging platform that provides pub/sub messaging, presence, push notifications, chat, LiveSync, and AI transport over WebSocket and HTTP. It powers large‑scale applications with low latency, high reliability, and built‑in SDKs for many languages. Ably offers a public OpenAPI specification via its GitHub repository and supports features such as message history, queues, rules, and analytics. The platform is used by enterprises across finance, sports, education, and media to deliver live data streams and interactive experiences at scale.
 
 **Areas:** Real-Time · WebSocket · Pub/Sub · Messaging · Streaming · Push Notifications · Chat · Live Sync
 
@@ -105,19 +105,13 @@ Individual events and webhooks the provider emits.
 - [/](https://apis.io/channels/ably/connection/)
 - [/sse](https://apis.io/channels/ably/sse/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/ably/](https://apis.io/graphqls/ably/ably-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Ably Agentic Access](https://apis.io/agentic-access/ably/ably-agentic-access/)
 
-#### JSON Schema (79)
+#### JSON Schema (85)
 
 The data models the API reads and writes.
 
@@ -146,13 +140,19 @@ The data models the API reads and writes.
 - [azure_function_rule_patch](https://apis.io/schemas/ably/ably-azure-function-rule-patch/)
 - [azure_function_rule_post](https://apis.io/schemas/ably/ably-azure-function-rule-post/)
 - [azure_function_rule_response](https://apis.io/schemas/ably/ably-azure-function-rule-response/)
-- …and 54 more published on APIs.io
+- …and 60 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
 - [Ably Structure](https://apis.io/json-structure/ably/ably-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ably Context](https://apis.io/jsonld/ably/ably-context/)
 
 #### Examples (2)
 
@@ -180,12 +180,30 @@ Postman and Open Collection request collections.
 - [Control API v1 apps Status API](https://apis.io/collections/ably/open-ably-status-api/)
 - [Control API v1 apps tokens API](https://apis.io/collections/ably/open-ably-tokens-api/)
 
-#### Governance rules (2)
+#### Overlays (12)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Ably Apps Api Phrasing Overlay](https://apis.io/overlays/ably/ably-apps-api-phrasing-overlay/)
+- [Ably Authentication Api Phrasing Overlay](https://apis.io/overlays/ably/ably-authentication-api-phrasing-overlay/)
+- [Ably History Api Phrasing Overlay](https://apis.io/overlays/ably/ably-history-api-phrasing-overlay/)
+- [Ably Keys Api Phrasing Overlay](https://apis.io/overlays/ably/ably-keys-api-phrasing-overlay/)
+- [Ably Namespaces Api Phrasing Overlay](https://apis.io/overlays/ably/ably-namespaces-api-phrasing-overlay/)
+- [Ably Publishing Api Phrasing Overlay](https://apis.io/overlays/ably/ably-publishing-api-phrasing-overlay/)
+- [Ably Push Api Phrasing Overlay](https://apis.io/overlays/ably/ably-push-api-phrasing-overlay/)
+- [Ably Queues Api Phrasing Overlay](https://apis.io/overlays/ably/ably-queues-api-phrasing-overlay/)
+- [Ably Rules Api Phrasing Overlay](https://apis.io/overlays/ably/ably-rules-api-phrasing-overlay/)
+- [Ably Stats Api Phrasing Overlay](https://apis.io/overlays/ably/ably-stats-api-phrasing-overlay/)
+- [Ably Status Api Phrasing Overlay](https://apis.io/overlays/ably/ably-status-api-phrasing-overlay/)
+- [Ably Tokens Api Phrasing Overlay](https://apis.io/overlays/ably/ably-tokens-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Ably — asyncapi rules](https://apis.io/rules/ably/ably-asyncapi-spectral-rules/)
 - [Ably — jsonschema rules](https://apis.io/rules/ably/ably-jsonschema-spectral-rules/)
+- [Ably API Rules](https://apis.io/rules/ably/ably-rules/)
 
 #### Security (4)
 
@@ -221,24 +239,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ably.com/)
 - [Documentation](https://ably.com/docs)
+- [Getting started](https://ably.com/docs/getting-started/flutter.md?source=llms.txt)
 - [Pricing](https://ably.com/pricing)
+- [Sign up](https://ably.com/sign-up)
+- [Support](https://ably.com/support)
 - [Blog](https://voltaire.ably.com/blog/rss.xml)
+- [Security](https://ably.com/disclosure)
+- [Compliance](https://security.ably.com/)
+- [Terms of service](https://ably.com/terms-v1)
+- [Privacy policy](https://ably.com/privacy)
 - [Status](https://status.ably.com/)
 
 ## API Evangelist rating
 
-**Kin Score 45.8** — developing · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 42.0** — developing · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 58.8 |
+| Contract quality | 57.8 |
 | Contract governance | 13.6 |
-| Operational transparency | 35.7 |
+| Operational transparency | 39.5 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 46.8 |
+| Access clarity | 26.3 |
 
-**Agent readiness 26.3** — agent-aware
+**Agent readiness 26.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -263,10 +288,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
